@@ -1,0 +1,22 @@
+# Sensitive config (contains server URL/IP)
+config/ip_config
+
+# Runtime data (auto-generated)
+data/label_log.jsonl
+data/evidence_vault.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
